@@ -88,6 +88,15 @@ main {
 .event-view dt { margin: 0 0 .25rem; color: #e8f0e9; font-weight: 650; }
 .event-view dd { margin: 0; color: #b9c6bb; font-size: .92rem; line-height: 1.55; }
 .timeline-note { margin: .45rem 0 0; color: #a2b2a7; font-size: .78rem; }
+.research { border-top: 1px solid #354238; margin-top: clamp(2.25rem, 6vw, 4.5rem); padding-top: 1.5rem; }
+.research h2 { font-size: clamp(1.55rem, 3vw, 2.25rem); margin: 0; letter-spacing: -.03em; }
+.research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.research-grid article { min-width: 0; padding: 1rem 1.1rem; border: 1px solid #354238; border-radius: .5rem; background: #151e17; }
+.research-grid h3 { margin: 0; font-size: 1.15rem; }
+.research-grid p { margin: .5rem 0; color: #c5d0c7; max-width: 48ch; }
+.research-grid a, .research-more a { display: inline-flex; align-items: center; min-height: 44px; }
+.research-more { margin: .75rem 0 0; font-size: .9rem; }
+@media (max-width: 600px) { .research-grid { grid-template-columns: 1fr; } }
 .sr-only { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 @media (max-width: 760px) {
   .scene-wrap { width: calc(100% - 2.5rem); }
