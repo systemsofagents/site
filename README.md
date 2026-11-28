@@ -1,6 +1,6 @@
 # Systems of Agents site
 
-Source for https://systemsofagents.org/. Published experiment code and notes belong in [systemsofagents/experiments](https://github.com/systemsofagents/experiments); this repository alone builds the website.
+Source for https://systemsofagents.org/. Published experiment code and notes belong in [systemsofagents/scratchpad](https://github.com/systemsofagents/scratchpad); this repository alone builds the website.
 
 ## Development
 

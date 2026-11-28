@@ -1,3 +1,3 @@
-An exploration of how people and agents work together to do useful work and make steady progress over time.
+A research notebook on how people and agents do useful work together and follow through over time.
 
-[Explore the research on GitHub ↗](https://github.com/systemsofagents/experiments)
+[Explore the Scratchpad on GitHub ↗](https://github.com/systemsofagents/scratchpad)

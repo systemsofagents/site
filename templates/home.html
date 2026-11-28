@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Systems of Agents</title>
-<meta name="description" content="An exploration of how people and agents work together to do useful work and make steady progress over time.">
+<meta name="description" content="A research notebook on how people and agents do useful work together and follow through over time.">
 <meta name="theme-color" content="#101613"><link rel="canonical" href="https://systemsofagents.org/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/site.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Systems of Agents">
 <meta property="og:title" content="Systems of Agents">
-<meta property="og:description" content="An exploration of how people and agents work together to do useful work and make steady progress over time.">
+<meta property="og:description" content="A research notebook on how people and agents do useful work together and follow through over time.">
 <meta property="og:url" content="https://systemsofagents.org/">
 <meta property="og:image" content="https://systemsofagents.org/brand/social/og-home.png?v=2">
 <meta property="og:image:width" content="1200">
@@ -14,7 +14,7 @@
 <meta property="og:image:alt" content="Systems of Agents and its Handoff mark.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Systems of Agents">
-<meta name="twitter:description" content="An exploration of how people and agents work together to do useful work and make steady progress over time.">
+<meta name="twitter:description" content="A research notebook on how people and agents do useful work together and follow through over time.">
 <meta name="twitter:image" content="https://systemsofagents.org/brand/social/og-home.png?v=2">
 <meta name="twitter:image:alt" content="Systems of Agents and its Handoff mark.">
 <link rel="apple-touch-icon" href="/brand/icons/icon-180.png">
@@ -31,22 +31,57 @@
     <div class="intro">%%MARKDOWN%%</div>
   </header>
   <section class="scene-wrap timeline" aria-labelledby="timeline-heading">
-    <h2 id="timeline-heading">One timeline, many roles.</h2>
-    <p class="timeline-intro">People, tools, and the world around them create events. Choose a moment to see which agents pick it up.</p>
+    <h2 id="timeline-heading">One request. Four moments.</h2>
+    <p class="timeline-intro">Follow a release brief from the first request to a confirmed send. Choose a moment to see what the system has to get right.</p>
     <fieldset class="event-rail">
-      <legend class="sr-only">Choose a moment in the timeline</legend>
-      <label class="event-choice"><input type="radio" name="timeline" value="1" checked><span>A message arrives</span></label>
-<label class="event-choice"><input type="radio" name="timeline" value="2" ><span>A file changes</span></label>
-<label class="event-choice"><input type="radio" name="timeline" value="3" ><span>A scheduled wake</span></label>
-<label class="event-choice"><input type="radio" name="timeline" value="4" ><span>A change is approved</span></label>
+      <legend class="sr-only">Choose a moment in the release brief timeline</legend>
+      <label class="event-choice"><input type="radio" name="timeline" value="1" aria-label="Request: an agent takes ownership" checked><span>Request</span></label>
+      <label class="event-choice"><input type="radio" name="timeline" value="2" aria-label="Change: the owner narrows the audience"><span>Change</span></label>
+      <label class="event-choice"><input type="radio" name="timeline" value="3" aria-label="Check: the system verifies recipients and approval"><span>Check</span></label>
+      <label class="event-choice"><input type="radio" name="timeline" value="4" aria-label="Confirm: the sent record resolves a timeout"><span>Confirm</span></label>
     </fieldset>
-    <div class="event-detail" aria-live="polite">
-      <section class="event-view" data-event="1"><p class="event-source">From a person</p><h3>“Can we move the Friday review?”</h3><dl><div><dt>Conversation</dt><dd>Asks which time works. The calendar stays unchanged.</dd></div><div><dt>Archive</dt><dd>Keeps the request with its original wording and time.</dd></div></dl></section>
-<section class="event-view" data-event="2"><p class="event-source">From the workspace</p><h3>A revised agenda lands in the shared folder.</h3><dl><div><dt>Workspace</dt><dd>Indexes the new version and keeps the previous one available.</dd></div><div><dt>Research</dt><dd>Asks another agent to check which agenda items changed.</dd></div><div><dt>Archive</dt><dd>Links the revision to the earlier request.</dd></div></dl></section>
-<section class="event-view" data-event="3"><p class="event-source">From the system</p><h3>The thread is getting too long to replay.</h3><dl><div><dt>Compaction</dt><dd>Builds a short working brief with links to the exact decisions.</dd></div><div><dt>Archive</dt><dd>Keeps the original timeline searchable.</dd></div><div><dt>Conversation</dt><dd>Picks up from the brief without asking everyone to start over.</dd></div></dl></section>
-<section class="event-view" data-event="4"><p class="event-source">From a person</p><h3>“Friday at 2 is good. Go ahead and update the invite.”</h3><dl><div><dt>External systems</dt><dd>Updates the calendar within the permission given.</dd></div><div><dt>Conversation</dt><dd>Reports the confirmed time back to the people involved.</dd></div><div><dt>Archive</dt><dd>Records the approval and the update receipt.</dd></div></dl></section>
+    <div class="event-detail">
+      <section class="event-view" data-event="1">
+        <p class="event-source">01 / A person asks</p>
+        <h3>“Prepare Friday’s release brief.”</h3>
+        <p class="event-outcome">The interaction agent replies promptly and hands the draft to the team. The owner can keep talking to it while the team works.</p>
+        <dl>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/interaction-agent.md">Interaction Agent</a></dt><dd>Replies within five seconds and confirms the handoff before saying work is underway.</dd></div>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/shared-session.md">Shared Session</a></dt><dd>Records the request and gives collaborators a common place to work.</dd></div>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/commitments.md">Commitments</a></dt><dd>Tracks who accepted the work, when it’s due, and what counts as done.</dd></div>
+        </dl>
+      </section>
+      <section class="event-view" data-event="2">
+        <p class="event-source">02 / The workspace changes</p>
+        <h3>The audience narrows while two agents are drafting.</h3>
+        <p class="event-outcome">The owner says “internal only.” An old draft with external recipients can no longer go out.</p>
+        <dl>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/feed.md">Feed</a></dt><dd>Flags a revised release file for review. The owner’s direct correction takes its own path.</dd></div>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/uncapped-session.md">Uncapped Session</a></dt><dd>Recovers the exact current decision even after earlier work has been compacted.</dd></div>
+        </dl>
+      </section>
+      <section class="event-view" data-event="3">
+        <p class="event-source">03 / Before the send</p>
+        <h3>“Send this version to the internal list.”</h3>
+        <p class="event-outcome">The system checks the actual audience. Approval applies to this brief and these recipients.</p>
+        <dl>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/facts-and-assumptions.md">Facts and Assumptions</a></dt><dd>Checks current list membership instead of assuming it’s unchanged.</dd></div>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/agent-identity-and-delegation.md">Bounded Delegation</a></dt><dd>Keeps the agent identifiable and limits what it can do for the owner.</dd></div>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/supervisor-agent.md">Supervisor Agent</a></dt><dd>Checks whether the owner approved this exact send. The tool checks permissions independently.</dd></div>
+        </dl>
+      </section>
+      <section class="event-view" data-event="4">
+        <p class="event-source">04 / The send times out</p>
+        <h3>Did the brief actually go out?</h3>
+        <p class="event-outcome">The agent checks the sent record instead of sending twice. It finds the brief and queues a confirmation for the owner.</p>
+        <dl>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/facts-and-assumptions.md">Facts and Assumptions</a></dt><dd>A timeout does not say whether the send happened. The sent record is evidence.</dd></div>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/commitments.md">Commitments</a></dt><dd>Closes the work only after the send is verified.</dd></div>
+          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/patterns/outbox.md">Outbox</a></dt><dd>Delivers one confirmation in the right place. A routine update can wait; a decision needed before the deadline can’t.</dd></div>
+        </dl>
+      </section>
     </div>
-    <p class="timeline-note">An illustrative scenario, not a live stream.</p>
+    <p class="timeline-note">Illustrative workflow. The patterns are proposed. <a href="https://github.com/systemsofagents/scratchpad/tree/main/patterns">Browse the pattern catalog on GitHub</a>.</p>
   </section>
 </main>
 </body>

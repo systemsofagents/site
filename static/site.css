@@ -52,7 +52,7 @@ main {
   background: linear-gradient(180deg,transparent 0%, #101613d9 6.5rem,#101613 14rem);
 }
 .timeline h2 { font-size: clamp(1.55rem, 3vw, 2.25rem); margin: 0; letter-spacing: -.03em; }
-.timeline-intro { margin: .6rem 0 1.2rem; color: #bac9bf; max-width: 43ch; }
+.timeline-intro { margin: .6rem 0 1.2rem; color: #bac9bf; max-width: 57ch; }
 .event-rail {
   display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .5rem;
   padding: 0; margin: 0; border: 0; min-inline-size: 0; position: relative;
@@ -72,7 +72,7 @@ main {
 .event-choice input:checked + span { color: var(--signal); }
 .event-choice input:focus-visible { outline: 2px solid #f7c982; outline-offset: 4px; }
 .event-choice:hover span { color: #fff; }
-.event-detail { border-top: 1px solid #354238; min-height: 14rem; }
+.event-detail { border-top: 1px solid #354238; min-height: 15.25rem; }
 .event-view { display: none; padding: 1.3rem 0 .2rem; }
 .timeline:has(input[value="1"]:checked) [data-event="1"],
 .timeline:has(input[value="2"]:checked) [data-event="2"],
@@ -80,6 +80,9 @@ main {
 .timeline:has(input[value="4"]:checked) [data-event="4"] { display: block; }
 .event-source { margin: 0 0 .4rem; color: #bbd7a8; font-size: .82rem; }
 .event-view h3 { margin: 0; font-size: clamp(1.25rem,2.5vw,1.7rem); font-weight: 600; letter-spacing: -.025em; }
+.event-outcome { max-width: 66ch; margin: .55rem 0 0; color: #c5d0c7; }
+.event-view dt a { color: inherit; text-decoration-color: #809772; }
+.event-view dt a:hover { color: var(--signal); text-decoration-color: currentColor; }
 .event-view dl { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin: 1.1rem 0 0; }
 .event-view dl div { border-left: 1px solid #637753; padding: 0 0 0 .75rem; }
 .event-view dt { margin: 0 0 .25rem; color: #e8f0e9; font-weight: 650; }
