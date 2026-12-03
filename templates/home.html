@@ -32,6 +32,7 @@
     <div class="intro" id="research">%%MARKDOWN%%</div>
   </header>
   <section class="scene-wrap timeline" aria-labelledby="timeline-heading">
+    <p class="eyebrow">Example 01 / Following through</p>
     <h2 id="timeline-heading">Did we renew the lease?</h2>
     <p class="timeline-intro">A personal agent follows a lease renewal for eight weeks. The most important thing it notices is what hasn’t happened.</p>
     <fieldset class="event-rail">
@@ -64,6 +65,41 @@
       </section>
     </div>
     <p class="timeline-note">Illustrative example, not a study result.</p>
+  </section>
+  <section class="scene-wrap timeline math-example" id="math-example" aria-labelledby="math-heading">
+    <p class="eyebrow">Example 02 / Expert steering</p>
+    <h2 id="math-heading">How many edges can you add without making a triangle?</h2>
+    <p class="timeline-intro">A mathematician gives a team of agents a graph problem and steps away. When the team hits a gap, one agent brings it back to the mathematician.</p>
+    <fieldset class="event-rail">
+      <legend class="sr-only">Choose a stage in the proof</legend>
+      <label class="event-choice"><input type="radio" name="proof" value="1" aria-label="Step 1: Brief" checked><span>01<small>Brief</small></span></label>
+      <label class="event-choice"><input type="radio" name="proof" value="2" aria-label="Step 2: Gap"><span>02<small>Gap</small></span></label>
+      <label class="event-choice"><input type="radio" name="proof" value="3" aria-label="Step 3: Redirect"><span>03<small>Redirect</small></span></label>
+      <label class="event-choice"><input type="radio" name="proof" value="4" aria-label="Step 4: Verify"><span>04<small>Verify</small></span></label>
+    </fieldset>
+    <div class="event-detail">
+      <section class="event-view" data-event="1">
+        <p class="event-source">01 / Brief</p>
+        <h3>“Find the exact maximum, and prove it.”</h3>
+        <p class="event-outcome">Given <var>n</var> vertices, one agent looks for a bound that holds for every triangle-free graph. Another looks for a graph that reaches it. A third tries to break the arguments.</p>
+      </section>
+      <section class="event-view" data-event="2">
+        <p class="event-source">02 / Gap</p>
+        <h3>The candidate looks right. The proof is too narrow.</h3>
+        <p class="event-outcome">Two nearly equal groups, with every possible edge between them, give a strong candidate. But the first bound assumes every vertex has the same number of neighbors. The lead agent brings back that specific gap instead of calling it solved.</p>
+      </section>
+      <section class="event-view" data-event="3">
+        <p class="event-source">03 / Redirect</p>
+        <h3>“Start with the vertex that has the most neighbors.”</h3>
+        <p class="event-outcome">The mathematician points out why it helps: no two of those neighbors can be joined, or they’d form a triangle with that vertex. The team drops the equal-degree assumption and counts edges from the vertices outside that neighbor set.</p>
+      </section>
+      <section class="event-view" data-event="4">
+        <p class="event-source">04 / Verify</p>
+        <h3>The upper bound and the construction match.</h3>
+        <p class="event-outcome">With <var>d</var> neighbors at the busiest vertex, every edge touches one of the other <var>n</var> − <var>d</var> vertices. Each has at most <var>d</var> neighbors. That gives <var>d</var>(<var>n</var> − <var>d</var>) ≤ ⌊<var>n</var>²/4⌋, and the two groups attain it. The lead agent returns the argument, the construction, and what an independent check verified.</p>
+      </section>
+    </div>
+    <p class="timeline-note">Illustrative workflow for <a href="https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.html#SimpleGraph.turanNumber_two">Mantel’s theorem</a>, a known result. No agent run is reported here.</p>
   </section>
   <footer class="scene-wrap scene-links">
     <nav class="hero-nav" aria-label="Read the book and evidence">

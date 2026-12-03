@@ -38,9 +38,9 @@ main {
   mix-blend-mode: screen;
   transition: left 420ms ease;
 }
-.scene:has(input[value="2"]:checked) { --pulse: 36%; }
-.scene:has(input[value="3"]:checked) { --pulse: 57%; }
-.scene:has(input[value="4"]:checked) { --pulse: 83%; }
+.scene:has(input[name="timeline"][value="2"]:checked) { --pulse: 36%; }
+.scene:has(input[name="timeline"][value="3"]:checked) { --pulse: 57%; }
+.scene:has(input[name="timeline"][value="4"]:checked) { --pulse: 83%; }
 @media (prefers-reduced-motion: reduce) { .scene-pulse { transition: none; } }
 .scene-wrap { width: min(71rem, calc(100% - 5rem)); margin-inline: auto; }
 .scene-intro { padding-bottom: clamp(2rem, 5vw, 4rem); }
@@ -59,6 +59,7 @@ main {
   position: relative;
   background: linear-gradient(180deg,transparent 0%, #101613d9 6.5rem,#101613 14rem);
 }
+.math-example { margin-top: clamp(2.5rem, 6vw, 4.5rem); padding-top: 1.5rem; border-top: 1px solid #354238; background: none; }
 .timeline h2 { font-size: clamp(1.55rem, 3vw, 2.25rem); margin: 0; letter-spacing: -.03em; }
 .timeline-intro { margin: .6rem 0 1.2rem; color: #bac9bf; max-width: 57ch; }
 .event-rail {
