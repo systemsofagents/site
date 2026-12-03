@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Systems of Agents</title>
-<meta name="description" content="What keeps working after the context fills up, the user changes their mind, or the model gets replaced? A book in progress.">
+<meta name="description" content="A book in progress about personal agents that follow through over time and systems of agents that carry hard projects to a verified result.">
 <meta name="theme-color" content="#101613"><link rel="canonical" href="https://systemsofagents.org/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/site.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Systems of Agents">
 <meta property="og:title" content="Systems of Agents">
-<meta property="og:description" content="What keeps working after the context fills up, the user changes their mind, or the model gets replaced? A book in progress.">
+<meta property="og:description" content="A book in progress about personal agents that follow through over time and systems of agents that carry hard projects to a verified result.">
 <meta property="og:url" content="https://systemsofagents.org/">
 <meta property="og:image" content="https://systemsofagents.org/brand/social/og-home.png?v=2">
 <meta property="og:image:width" content="1200">
@@ -14,7 +14,7 @@
 <meta property="og:image:alt" content="Systems of Agents and its Handoff mark.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Systems of Agents">
-<meta name="twitter:description" content="What keeps working after the context fills up, the user changes their mind, or the model gets replaced? A book in progress.">
+<meta name="twitter:description" content="A book in progress about personal agents that follow through over time and systems of agents that carry hard projects to a verified result.">
 <meta name="twitter:image" content="https://systemsofagents.org/brand/social/og-home.png?v=2">
 <meta name="twitter:image:alt" content="Systems of Agents and its Handoff mark.">
 <link rel="apple-touch-icon" href="/brand/icons/icon-180.png">
@@ -30,45 +30,47 @@
     <p class="eyebrow">A book in progress</p>
     <h1>Systems of Agents</h1>
     <div class="intro" id="research">%%MARKDOWN%%</div>
+  </header>
+  <section class="scene-wrap timeline" aria-labelledby="timeline-heading">
+    <h2 id="timeline-heading">Did we renew the lease?</h2>
+    <p class="timeline-intro">A personal agent follows a lease renewal for eight weeks. The most important thing it notices is what hasn’t happened.</p>
+    <fieldset class="event-rail">
+      <legend class="sr-only">Choose a week in the lease renewal</legend>
+      <label class="event-choice"><input type="radio" name="timeline" value="1" aria-label="Week 1: Request" checked><span>Week 1<small>Request</small></span></label>
+      <label class="event-choice"><input type="radio" name="timeline" value="2" aria-label="Week 4: Offer"><span>Week 4<small>Offer</small></span></label>
+      <label class="event-choice"><input type="radio" name="timeline" value="3" aria-label="Week 6: No reply"><span>Week 6<small>No reply</small></span></label>
+      <label class="event-choice"><input type="radio" name="timeline" value="4" aria-label="Week 8: Renewed"><span>Week 8<small>Renewed</small></span></label>
+    </fieldset>
+    <div class="event-detail">
+      <section class="event-view" data-event="1">
+        <p class="event-source">Week 1 / Request</p>
+        <h3>“I want to stay. Track the renewal, but don’t agree to new terms for me.”</h3>
+        <p class="event-outcome">The agent records the deadline, schedules a check, and keeps track of which decisions are yours.</p>
+      </section>
+      <section class="event-view" data-event="2">
+        <p class="event-source">Week 4 / Offer</p>
+        <h3>The offer arrives in a new email thread.</h3>
+        <p class="event-outcome">The agent connects it to the open renewal, compares the terms with the current lease, and brings you the changes that need a decision.</p>
+      </section>
+      <section class="event-view" data-event="3">
+        <p class="event-source">Week 6 / No reply</p>
+        <h3>Nothing new arrives. The agent checks anyway.</h3>
+        <p class="event-outcome">You’ve signed. The landlord hasn’t. The scheduled check catches the missing signature before the deadline. The agent alerts you and drafts a follow-up for your approval.</p>
+      </section>
+      <section class="event-view" data-event="4">
+        <p class="event-source">Week 8 / Renewed</p>
+        <h3>Both signatures are in.</h3>
+        <p class="event-outcome">The agent verifies both signatures, saves the final lease, clears the pending reminder, and tells you it’s done. The calendar, saved lease, and next conversation tell the same story.</p>
+      </section>
+    </div>
+    <p class="timeline-note">Illustrative example, not a study result.</p>
+  </section>
+  <footer class="scene-wrap scene-links">
     <nav class="hero-nav" aria-label="Read the book and evidence">
       <a class="hero-start" id="chapters" href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/README.md">Read the chapters</a>
       <a id="evidence" href="https://github.com/systemsofagents/scratchpad/blob/main/studies/README.md#evidence-so-far">See what we’ve tested</a>
     </nav>
-  </header>
-  <section class="scene-wrap timeline" aria-labelledby="timeline-heading">
-    <h2 id="timeline-heading">Did the brief actually go out?</h2>
-    <p class="timeline-intro">A release brief changes while two agents are drafting it. Follow what happens from the first request to the send.</p>
-    <fieldset class="event-rail">
-      <legend class="sr-only">Choose a moment in the release brief timeline</legend>
-      <label class="event-choice"><input type="radio" name="timeline" value="1" aria-label="Request: an agent takes ownership" checked><span>Request</span></label>
-      <label class="event-choice"><input type="radio" name="timeline" value="2" aria-label="Change: the requester narrows the audience"><span>Change</span></label>
-      <label class="event-choice"><input type="radio" name="timeline" value="3" aria-label="Check: the system verifies recipients and approval"><span>Check</span></label>
-      <label class="event-choice"><input type="radio" name="timeline" value="4" aria-label="Confirm: the sent record resolves a timeout"><span>Confirm</span></label>
-    </fieldset>
-    <div class="event-detail">
-      <section class="event-view" data-event="1">
-        <p class="event-source">01 / A person asks</p>
-        <h3>“Prepare Friday’s release brief.”</h3>
-        <p class="event-outcome">The agent takes on the Friday brief and starts a draft. The requester can still change the instructions.</p>
-      </section>
-      <section class="event-view" data-event="2">
-        <p class="event-source">02 / The workspace changes</p>
-        <h3>“Actually, keep it internal.”</h3>
-        <p class="event-outcome">A revised release file updates the draft. The requester’s correction narrows the audience. The agent still needs approval to send.</p>
-      </section>
-      <section class="event-view" data-event="3">
-        <p class="event-source">03 / Before the send</p>
-        <h3>“Send this version to the internal list.”</h3>
-        <p class="event-outcome">The agent checks who is on the list before sending. The approval covers this version and these recipients.</p>
-      </section>
-      <section class="event-view" data-event="4">
-        <p class="event-source">04 / The send times out</p>
-        <h3>Check the sent record.</h3>
-        <p class="event-outcome">The send times out. The agent checks the sent record before trying again. The brief is there, so it can confirm the send without sending twice.</p>
-      </section>
-    </div>
-    <p class="timeline-note">Illustrative example. No study result is shown here.</p>
-  </section>
+  </footer>
 </main>
 </body>
 </html>

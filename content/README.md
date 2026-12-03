@@ -1,3 +1,3 @@
-A demo tells you what an agent can do once. I want to know what keeps working after the context fills up, the user changes their mind, or the model gets replaced.
+Can a personal agent follow through eight weeks later, without being reminded?
 
-I’m writing this book around two settings: personal agents that work alongside people over time, and research swarms that go deep on hard problems.
+I’m writing about agents that stay useful as people’s lives change, and systems of agents that can take a hard project from brief to verified result with little day-to-day oversight.
