@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Systems of Agents</title>
-<meta name="description" content="A book in progress on building reliable systems of agents, grounded in experiments with personal agents and research swarms.">
+<meta name="description" content="What keeps working after the context fills up, the user changes their mind, or the model gets replaced? A book in progress.">
 <meta name="theme-color" content="#101613"><link rel="canonical" href="https://systemsofagents.org/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/site.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Systems of Agents">
 <meta property="og:title" content="Systems of Agents">
-<meta property="og:description" content="A book in progress on building reliable systems of agents, grounded in experiments with personal agents and research swarms.">
+<meta property="og:description" content="What keeps working after the context fills up, the user changes their mind, or the model gets replaced? A book in progress.">
 <meta property="og:url" content="https://systemsofagents.org/">
 <meta property="og:image" content="https://systemsofagents.org/brand/social/og-home.png?v=2">
 <meta property="og:image:width" content="1200">
@@ -14,7 +14,7 @@
 <meta property="og:image:alt" content="Systems of Agents and its Handoff mark.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Systems of Agents">
-<meta name="twitter:description" content="A book in progress on building reliable systems of agents, grounded in experiments with personal agents and research swarms.">
+<meta name="twitter:description" content="What keeps working after the context fills up, the user changes their mind, or the model gets replaced? A book in progress.">
 <meta name="twitter:image" content="https://systemsofagents.org/brand/social/og-home.png?v=2">
 <meta name="twitter:image:alt" content="Systems of Agents and its Handoff mark.">
 <link rel="apple-touch-icon" href="/brand/icons/icon-180.png">
@@ -29,50 +29,15 @@
     <img class="mark" src="/brand/logos/mark-dark.svg" width="56" height="56" alt="">
     <p class="eyebrow">A book in progress</p>
     <h1>Systems of Agents</h1>
-    <div class="intro">%%MARKDOWN%%</div>
-    <nav class="hero-nav" aria-label="On this page">
-      <a class="hero-start" href="#chapters">Read the chapters</a>
-      <a href="#evidence">See how we test</a>
+    <div class="intro" id="research">%%MARKDOWN%%</div>
+    <nav class="hero-nav" aria-label="Read the book and evidence">
+      <a class="hero-start" id="chapters" href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/README.md">Read the chapters</a>
+      <a id="evidence" href="https://github.com/systemsofagents/scratchpad/blob/main/studies/README.md#evidence-so-far">See what we’ve tested</a>
     </nav>
   </header>
-  <section class="scene-wrap book" id="chapters" aria-labelledby="chapters-heading">
-    <h2 id="chapters-heading">Chapters</h2>
-    <p class="section-intro">A working table of contents. Each chapter starts with a problem, considers ways to solve it, and points to what we’ve tested or still need to learn.</p>
-    <div class="chapter-grid">
-      <section class="chapter-group" aria-labelledby="chapter-group-1">
-        <h3 id="chapter-group-1">Direction</h3>
-        <ul>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/interaction-agent.md">Steering</a><p>How do people and events redirect work already underway?</p></li>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/feed.md">Feed</a><p>Which events warrant waking an agent, and how quickly?</p></li>
-        </ul>
-      </section>
-      <section class="chapter-group" aria-labelledby="chapter-group-2">
-        <h3 id="chapter-group-2">Continuity and coordination</h3>
-        <ul>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/shared-session.md">Shared Session</a><p>How do people and agents work together in one room?</p></li>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/uncapped-session.md">Uncapped Session</a><p>How does a session stay useful after its history stops fitting in context?</p></li>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/commitments.md">Commitments</a><p>How does a promise get an owner and a verified resolution?</p></li>
-        </ul>
-      </section>
-      <section class="chapter-group" aria-labelledby="chapter-group-3">
-        <h3 id="chapter-group-3">Authority and verification</h3>
-        <ul>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/agent-identity-and-delegation.md">Agent Identity and Bounded Delegation</a><p>Who is acting, on whose behalf, and within which limits?</p></li>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/facts-and-assumptions.md">Facts and Assumptions</a><p>What has been checked, and what are we treating as true for now?</p></li>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/supervisor-agent.md">Oversight</a><p>What should be checked in the background, and what must pass a gate?</p></li>
-        </ul>
-      </section>
-      <section class="chapter-group" aria-labelledby="chapter-group-4">
-        <h3 id="chapter-group-4">Delivery</h3>
-        <ul>
-          <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/outbox.md">Outbox</a><p>What should reach a person, where, and how urgently?</p></li>
-        </ul>
-      </section>
-    </div>
-  </section>
   <section class="scene-wrap timeline" aria-labelledby="timeline-heading">
-    <h2 id="timeline-heading">One request. Four moments.</h2>
-    <p class="timeline-intro">Follow a release brief from the first request to a confirmed send. Choose a moment to see what the system has to get right.</p>
+    <h2 id="timeline-heading">Did the brief actually go out?</h2>
+    <p class="timeline-intro">A release brief changes while two agents are drafting it. Follow what happens from the first request to the send.</p>
     <fieldset class="event-rail">
       <legend class="sr-only">Choose a moment in the release brief timeline</legend>
       <label class="event-choice"><input type="radio" name="timeline" value="1" aria-label="Request: an agent takes ownership" checked><span>Request</span></label>
@@ -84,74 +49,25 @@
       <section class="event-view" data-event="1">
         <p class="event-source">01 / A person asks</p>
         <h3>“Prepare Friday’s release brief.”</h3>
-        <p class="event-outcome">The requester gets a quick reply while the team drafts in the background. The work can still be redirected.</p>
-        <dl>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/interaction-agent.md#bind-the-signal-to-the-work">Steering</a></dt><dd>Turns the request into a goal the team can act on and the requester can revise.</dd></div>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/shared-session.md">Shared Session</a></dt><dd>Records the request and gives collaborators a common place to work.</dd></div>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/commitments.md">Commitments</a></dt><dd>Tracks who accepted the work, when it’s due, and what counts as done.</dd></div>
-        </dl>
+        <p class="event-outcome">The agent takes on the Friday brief and starts a draft. The requester can still change the instructions.</p>
       </section>
       <section class="event-view" data-event="2">
         <p class="event-source">02 / The workspace changes</p>
-        <h3>The audience narrows while two agents are drafting.</h3>
-        <p class="event-outcome">The requester changes the audience to “internal only.” A revised release file also comes in. The file updates the draft; the requester’s correction narrows the audience. Neither is approval to send.</p>
-        <dl>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/feed.md">Feed</a></dt><dd>Flags a revised release file for review. The file is new information, not permission.</dd></div>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/uncapped-session.md">Uncapped Session</a></dt><dd>Recovers the exact current decision even after earlier work has been compacted.</dd></div>
-        </dl>
+        <h3>“Actually, keep it internal.”</h3>
+        <p class="event-outcome">A revised release file updates the draft. The requester’s correction narrows the audience. The agent still needs approval to send.</p>
       </section>
       <section class="event-view" data-event="3">
         <p class="event-source">03 / Before the send</p>
         <h3>“Send this version to the internal list.”</h3>
-        <p class="event-outcome">The system checks the actual audience. Approval applies to this brief and these recipients.</p>
-        <dl>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/facts-and-assumptions.md">Facts and Assumptions</a></dt><dd>Checks current list membership instead of assuming it’s unchanged.</dd></div>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/agent-identity-and-delegation.md">Bounded Delegation</a></dt><dd>Keeps the agent identifiable and limits what it can do for the requester.</dd></div>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/supervisor-agent.md#review-decisions-claims-and-effects">Oversight</a></dt><dd>Background review catches drift; a required check verifies approval for this version and audience before sending.</dd></div>
-        </dl>
+        <p class="event-outcome">The agent checks who is on the list before sending. The approval covers this version and these recipients.</p>
       </section>
       <section class="event-view" data-event="4">
         <p class="event-source">04 / The send times out</p>
-        <h3>Did the brief actually go out?</h3>
-        <p class="event-outcome">The agent checks the sent record instead of sending twice. It finds the brief and queues a confirmation for the requester.</p>
-        <dl>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/facts-and-assumptions.md">Facts and Assumptions</a></dt><dd>A timeout does not say whether the send happened. The sent record is evidence.</dd></div>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/commitments.md">Commitments</a></dt><dd>Records the sent item as the evidence that closes the commitment.</dd></div>
-          <div><dt><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/outbox.md">Outbox</a></dt><dd>Delivers one confirmation in the right place. A routine update can wait; a decision needed before the deadline can’t.</dd></div>
-        </dl>
+        <h3>Check the sent record.</h3>
+        <p class="event-outcome">The send times out. The agent checks the sent record before trying again. The brief is there, so it can confirm the send without sending twice.</p>
       </section>
     </div>
-    <p class="timeline-note">This example shows how the chapter ideas fit together. It is an illustration, not a study result.</p>
-  </section>
-  <section class="scene-wrap research" id="research" aria-labelledby="research-heading">
-    <h2 id="research-heading">Two settings for the research</h2>
-    <div class="research-grid">
-      <article>
-        <h3>Personal agents</h3>
-        <p>Can an agent stay useful over months as a person’s priorities change? We study how it takes corrections, remembers what matters, and follows through on commitments.</p>
-        <a href="https://github.com/systemsofagents/scratchpad#personal-agent">Follow the personal agent track ↗</a>
-      </article>
-      <article>
-        <h3>Research swarms</h3>
-        <p>How much deeper can a team of agents get on one hard problem? We study how a scoped mandate, independent checks, and shared evidence turn parallel work into verified progress.</p>
-        <a href="https://github.com/systemsofagents/scratchpad#research-swarm">Follow the research swarm track ↗</a>
-      </article>
-    </div>
-  </section>
-  <section class="scene-wrap evidence" id="evidence" aria-labelledby="evidence-heading">
-    <h2 id="evidence-heading">How we test the ideas</h2>
-    <p class="section-intro">We hold the task, tools, and budget fixed, change one part of the system, and check what improves. We rerun the same tasks as models change. The results can change what a chapter recommends, or how the book is organized.</p>
-    <div class="evidence-links">
-      <article>
-        <h3><a href="https://github.com/systemsofagents/scratchpad/blob/main/studies/README.md">Studies</a></h3>
-        <p>Test specific claims against a baseline. Record failures and null results alongside gains.</p>
-      </article>
-      <article>
-        <h3><a href="https://github.com/systemsofagents/scratchpad/blob/main/benchmarks/README.md">Benchmarks</a></h3>
-        <p>Reuse the same tasks and graders to compare designs across model releases.</p>
-      </article>
-    </div>
-    <p class="evidence-more"><a href="https://github.com/systemsofagents/scratchpad/blob/main/studies/README.md#evidence-so-far">What we’ve checked so far</a><a href="https://github.com/systemsofagents/scratchpad">Browse the Scratchpad on GitHub ↗</a></p>
+    <p class="timeline-note">Illustrative example. No study result is shown here.</p>
   </section>
 </main>
 </body>
