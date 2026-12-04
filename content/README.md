@@ -1,3 +1,3 @@
-Can a personal agent follow through eight weeks later, without being reminded?
+Can an agent follow through eight weeks later without being reminded?
 
-I’m writing about systems of agents that take direction, keep working when you step away, and show you what actually happened.
+You might talk to one agent while several others do the work. The agent you talk to represents the system. This book is about how that system takes direction, keeps working when you step away, and shows you what actually happened.
