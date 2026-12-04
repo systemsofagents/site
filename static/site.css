@@ -109,6 +109,31 @@ main {
   .event-detail { min-height: 0; }
   .timeline-note { margin-top: 1.25rem; }
 }
+@media (min-width: 960px) {
+  .scene { padding-top: clamp(3rem, 5vw, 5rem); }
+  .scene-wrap { width: min(85rem, calc(100% - 6rem)); }
+  .scene-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 3vw, 3rem);
+    align-items: stretch;
+    padding-bottom: clamp(2.5rem, 4vw, 4rem);
+  }
+  .intro-copy { min-width: 0; grid-area: 1 / 1; }
+  .scene-intro h1 { max-width: none; font-size: clamp(3.25rem, 5.4vw, 5.65rem); text-wrap: balance; }
+  .scene-intro .intro { max-width: 42rem; }
+  .scene-intro .intro p:first-child { max-width: none; }
+  .scene-field {
+    grid-area: 1 / 2;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    min-height: 21rem;
+    mask-image: linear-gradient(90deg,transparent,#000 12%,#000 93%,transparent), linear-gradient(0deg,transparent,#000 16%,#000 84%,transparent);
+  }
+  .scene-art { position: absolute; inset: 0; }
+}
 @supports not selector(:has(*)) {
   .event-rail { display: none; }
   .event-view { display: block; }
