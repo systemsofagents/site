@@ -31,6 +31,10 @@
       <p class="eyebrow">A book in progress</p>
       <h1>Systems of Agents</h1>
       <div class="intro" id="research">%%MARKDOWN%%</div>
+      <nav class="hero-nav" aria-label="Read the book and evidence">
+        <a class="hero-start" href="#chapters">Read the chapters</a>
+        <a id="evidence" href="https://github.com/systemsofagents/scratchpad/blob/main/studies/README.md#evidence-so-far">See what we’ve tested</a>
+      </nav>
     </div>
   </header>
   <section class="scene-wrap timeline" aria-labelledby="timeline-heading">
@@ -103,12 +107,47 @@
     </div>
     <p class="timeline-note">Illustrative workflow for <a href="https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.html#SimpleGraph.turanNumber_two">Mantel’s theorem</a>, a known result. No agent run is reported here.</p>
   </section>
-  <footer class="scene-wrap scene-links">
-    <nav class="hero-nav" aria-label="Read the book and evidence">
-      <a class="hero-start" id="chapters" href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/README.md">Read the chapters</a>
-      <a id="evidence" href="https://github.com/systemsofagents/scratchpad/blob/main/studies/README.md#evidence-so-far">See what we’ve tested</a>
+  <section class="scene-wrap timeline math-example" aria-labelledby="chapters">
+    <p class="eyebrow">Book outline</p>
+    <h2 id="chapters">Chapters</h2>
+    <p class="timeline-intro">Ten chapters about how agents take direction, keep work moving, and show what happened.</p>
+    <nav class="hero-nav" aria-label="Chapter parts">
+      <a href="#direction">Direction</a>
+      <a href="#continuity-and-coordination">Continuity and coordination</a>
+      <a href="#authority-and-verification">Authority and verification</a>
+      <a href="#delivery">Delivery</a>
     </nav>
-  </footer>
+    <section aria-labelledby="direction">
+      <h3 id="direction">Direction</h3>
+      <ul>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/archetypes.md">Archetypes</a>: Separate the agents that do the work from the roles that help them do it.</li>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/interaction-agent.md">Steering</a>: Let people redirect, correct, or stop work without starting over.</li>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/feed.md">Feed</a>: Decide which incoming events should wake an agent and which can wait.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="continuity-and-coordination">
+      <h3 id="continuity-and-coordination">Continuity and coordination</h3>
+      <ul>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/shared-session.md">The Shared Session</a>: Give people and agents a durable place to coordinate around a goal.</li>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/uncapped-session.md">The Uncapped Session</a>: Keep a conversation useful after its history no longer fits in one model call.</li>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/commitments.md">Commitments</a>: Keep promises alive across restarts and verify that they were fulfilled.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="authority-and-verification">
+      <h3 id="authority-and-verification">Authority and verification</h3>
+      <ul>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/agent-identity-and-delegation.md">Agent Identity and Bounded Delegation</a>: Know who acted, on whose behalf, and within what limits.</li>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/facts-and-assumptions.md">Facts and Assumptions</a>: Separate what the evidence supports from what the system is assuming.</li>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/supervisor-agent.md">Oversight</a>: Independently check decisions, claims, and actions against the mandate.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="delivery">
+      <h3 id="delivery">Delivery</h3>
+      <ul>
+        <li><a href="https://github.com/systemsofagents/scratchpad/blob/main/chapters/outbox.md">Outbox</a>: Decide what to tell a person, when to tell them, and what can wait.</li>
+      </ul>
+    </section>
+  </section>
 </main>
 </body>
 </html>
